@@ -27,7 +27,9 @@ requires "nim >= 2.2.14",
          "stew >= 0.6.4",
          "stint >= 0.9.0",
          "unittest2 >= 0.2.0",
-         "websock >= 0.2.1 & < 0.6.0"
+         "websock >= 0.2.1 & < 0.6.0",
+         "asyncchannels"
+>>>>>>> 7283044 (Cross-thread RPC via async channel)
 
 let nimc = getEnv("NIMC", "nim") # Which nim compiler to use
 let lang = getEnv("NIMLANG", "c") # Which backend (c/cpp/js)
