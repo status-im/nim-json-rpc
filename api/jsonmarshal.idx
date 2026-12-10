@@ -3,18 +3,18 @@ nim	JrpcConv	jsonmarshal.html#JrpcConv	object JrpcConv		77
 nim	Reader	jsonmarshal.html#Reader.t,typeJrpcConv	template Reader(T`gensym1: type JrpcConv): type		78
 nim	Writer	jsonmarshal.html#Writer.t,typeJrpcConv	template Writer(T`gensym1: type JrpcConv): type		79
 nim	PreferredOutputType	jsonmarshal.html#PreferredOutputType.t,typeJrpcConv	template PreferredOutputType(T`gensym1: type JrpcConv): type		80
-nim	mimeType	jsonmarshal.html#mimeType.t,typeJrpcConv	template mimeType(T`gensym1: type JrpcConv): string		98
-nim	decode	jsonmarshal.html#decode.t,typeJrpcConv,JsonString,type,varargs[untyped]	template decode(Format: type JrpcConv; inputParam: JsonString; RecordType: type;\n       params: varargs[untyped]): auto		107
-nim	flavorUsesAutomaticObjectSerialization	jsonmarshal.html#flavorUsesAutomaticObjectSerialization.t,typeJrpcConv	template flavorUsesAutomaticObjectSerialization(_: type JrpcConv): bool		115
-nim	flavorOmitsOptionalFields	jsonmarshal.html#flavorOmitsOptionalFields.t,typeJrpcConv	template flavorOmitsOptionalFields(_: type JrpcConv): bool		116
-nim	flavorRequiresAllFields	jsonmarshal.html#flavorRequiresAllFields.t,typeJrpcConv	template flavorRequiresAllFields(_: type JrpcConv): bool		117
-nim	flavorAllowsUnknownFields	jsonmarshal.html#flavorAllowsUnknownFields.t,typeJrpcConv	template flavorAllowsUnknownFields(_: type JrpcConv): bool		118
-nim	flavorSkipNullFields	jsonmarshal.html#flavorSkipNullFields.t,typeJrpcConv	template flavorSkipNullFields(_: type JrpcConv): bool		119
-nim	flavorEnumRep	jsonmarshal.html#flavorEnumRep.t,typeJrpcConv	template flavorEnumRep(_: type JrpcConv): EnumRepresentation		122
-nim	flavorEnumRep	jsonmarshal.html#flavorEnumRep.t,typeJrpcConv,static[EnumRepresentation]	template flavorEnumRep(_: type JrpcConv; rep: static[EnumRepresentation])		125
+nim	mimeType	jsonmarshal.html#mimeType.t,typeJrpcConv	template mimeType(T`gensym1: type JrpcConv): string		96
+nim	decode	jsonmarshal.html#decode.t,typeJrpcConv,JsonString,type,varargs[untyped]	template decode(Format: type JrpcConv; inputParam: JsonString; RecordType: type;\n       params: varargs[untyped]): auto		98
+nim	flavorUsesAutomaticObjectSerialization	jsonmarshal.html#flavorUsesAutomaticObjectSerialization.t,typeJrpcConv	template flavorUsesAutomaticObjectSerialization(_: type JrpcConv): bool		106
+nim	flavorOmitsOptionalFields	jsonmarshal.html#flavorOmitsOptionalFields.t,typeJrpcConv	template flavorOmitsOptionalFields(_: type JrpcConv): bool		107
+nim	flavorRequiresAllFields	jsonmarshal.html#flavorRequiresAllFields.t,typeJrpcConv	template flavorRequiresAllFields(_: type JrpcConv): bool		108
+nim	flavorAllowsUnknownFields	jsonmarshal.html#flavorAllowsUnknownFields.t,typeJrpcConv	template flavorAllowsUnknownFields(_: type JrpcConv): bool		109
+nim	flavorSkipNullFields	jsonmarshal.html#flavorSkipNullFields.t,typeJrpcConv	template flavorSkipNullFields(_: type JrpcConv): bool		110
+nim	flavorEnumRep	jsonmarshal.html#flavorEnumRep.t,typeJrpcConv	template flavorEnumRep(_: type JrpcConv): EnumRepresentation		113
+nim	flavorEnumRep	jsonmarshal.html#flavorEnumRep.t,typeJrpcConv,static[EnumRepresentation]	template flavorEnumRep(_: type JrpcConv; rep: static[EnumRepresentation])		116
 nim	typeClassOrMemberAutoSerialize	jsonmarshal.html#typeClassOrMemberAutoSerialize,typeJrpcConv,,	proc typeClassOrMemberAutoSerialize(F: type JrpcConv; TC: distinct type;\n                               TM: distinct type): bool		53
 nim	typeAutoSerialize	jsonmarshal.html#typeAutoSerialize,typeJrpcConv,	proc typeAutoSerialize(F: type JrpcConv; TM: distinct type): bool		68
 nim	automaticSerialization	jsonmarshal.html#automaticSerialization.t,typeJrpcConv,,static[bool]	template automaticSerialization(F: type JrpcConv; T: distinct type; enable: static[bool])		19
 nim	automaticPrimitivesSerialization	jsonmarshal.html#automaticPrimitivesSerialization.t,typeJrpcConv,static[bool]	template automaticPrimitivesSerialization(F: type JrpcConv; enable: static[bool])		21
-nim	automaticBuiltinSerialization	jsonmarshal.html#automaticBuiltinSerialization.t,typeJrpcConv,static[bool]	template automaticBuiltinSerialization(F: type JrpcConv; enable: static[bool])		130
-nimgrp	flavorenumrep	jsonmarshal.html#flavorEnumRep-templates-all	template		122
+nim	automaticBuiltinSerialization	jsonmarshal.html#automaticBuiltinSerialization.t,typeJrpcConv,static[bool]	template automaticBuiltinSerialization(F: type JrpcConv; enable: static[bool])		120
+nimgrp	flavorenumrep	jsonmarshal.html#flavorEnumRep-templates-all	template		113
