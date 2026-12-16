@@ -1,7 +1,8 @@
 import
   std/json,
   stint,
-  ../../json_rpc/jsonmarshal
+  ../../json_rpc/jsonmarshal,
+  ./helpers
 
 {.push gcsafe, raises: [].}
 
